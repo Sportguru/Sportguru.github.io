@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ProPredict | Accurate Predictions</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+        }
+        header {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            color: #22c55e;
+            margin: 0;
+        }
+        header p {
+            color: #94a3b8;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        .card {
+            background: #020617;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            color: #38bdf8;
+        }
+        .prediction {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #1e293b;
+            padding: 10px 0;
+        }
+        .prediction:last-child {
+            border-bottom: none;
+        }
+        .status {
+            color: #22c55e;
+            font-weight: bold;
+        }
+        .accuracy {
+            text-align: center;
+            font-size: 24px;
+            color: #22c55e;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #020617;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+        @media (max-width: 600px) {
+            .prediction {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ProPredict</h1>
+    <p>Smart & Reliable Match Predictions</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🔥 Today’s Predictions</h2>
+
+        <div class="prediction">
+            <span>Team A vs Team B</span>
+            <span class="status">Home Win</span>
+        </div>
+
+        <div class="prediction">
+            <span>Team C vs Team D</span>
+            <span class="status">Over 2.5 Goals</span>
+        </div>
+
+        <div class="prediction">
+            <span>Team E vs Team F</span>
+            <span class="status">Both Teams to Score</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📊 Accuracy</h2>
+        <p class="accuracy">87% Win Rate</p>
+    </div>
+
+    <div class="card">
+        <h2>⚠️ Disclaimer</h2>
+        <p>
+            Predictions are for informational purposes only.  
+            We do not guarantee outcomes. Please play responsibly.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 ProPredict | Powered by GitHub Pages
+</footer>
+
+</body>
+</html>
